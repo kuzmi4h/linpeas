@@ -15,5 +15,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LocationTracker"
+rootProject.name = "locator_ya"
 include ':app'

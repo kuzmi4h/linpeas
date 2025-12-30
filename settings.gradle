@@ -1,0 +1,19 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+        maven { url 'https://storage.yandexcloud.net/maven-yandex/yandex-maps' }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://storage.yandexcloud.net/maven-yandex/yandex-maps' }
+    }
+}
+
+rootProject.name = "locator_ya"
+include ':app'

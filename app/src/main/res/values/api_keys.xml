@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Замените на ваш реальный API-ключ от Яндекс Карт -->
+    <string name="yandex_mapkit_api_key">YOUR_YANDEX_MAPKIT_API_KEY_HERE</string>
+</resources>
